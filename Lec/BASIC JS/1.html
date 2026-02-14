@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body style="background-color:black ;color:aliceblue ; font-size: large;" >
+    <div class="parent">
+       <!-- This is a comment--> 
+       <div class = "days">Sunday</div>
+       <div class = "days">Monday</div>
+       <div class = "days">Tuesday</div>
+       <div class = "days">Wednesday</div>
+       <div class = "days">Thursday</div>
+       <div class = "days">Friday</div>
+       <div class = "days">Saturday</div>
+    </div>
+
+</body>
+<script>
+    let parent = document.querySelector(".parent")
+    //console.log(parent)
+    //console.log(parent.children[0].innerHTML)
+    /*for(let i = 0 ; i <parent.children.length ; i++){
+        console.log(parent.children[i].innerHTML)
+    }
+    parent.children[0].style.backgroundColor = " pink"
+    */
+   //console.log(parent.firstElementChild);
+   //console.log(parent.lastElementChild);
+//    let child = parent.firstElementChild
+//    console.log(child)
+//    console.log(child.parentElement); // otjerwise we have to traverse whole tree to find but if we have stored child then we can find the parent
+//    console.log(child.nextElementSibling)
+    console.log("NODES : ",parent.childNodes); //text  denotes line break , it counts only one linebreak after that it will not count
+    
+
+</script>
+</html>

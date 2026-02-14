@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style = "background-color: black; color: aliceblue;">
+    <ul class="language">
+        <li>JavaScript</li>
+    </ul>
+</body>
+<script>
+    function addLanguage(langName){
+        const li = document.createElement('li')
+        li.innerHTML = `${langName}`
+        document.querySelector('.language').appendChild(li)
+    }
+    addLanguage("python") //Every time this method is called the tree is being traversed
+    addLanguage("typeScript")// Which is not a efficent way to do if we have thousand or lanks of nodes in our tree
+
+    function addOptiLang(langName){
+        const li = document.createElement('li')
+        li.appendChild(document.createTextNode(langName))
+        document.querySelector('.language').appendChild(li)
+    }
+    addOptiLang("Golang")
+
+    //Edit
+
+    const secondLang = document.querySelector("li:nth-child(2)")
+    //secondLang.innerHTML = "Mojo" // directly change
+    const newli = document.createElement('li') // creating new element and replacing with old one  
+    newli.textContent = "Mojo"
+    secondLang.replaceWith(newli)
+
+    // const firstLang = document.querySelector("li:nth-child(1)")
+    // const newli = document.createElement('li')
+    // newli.textContent = "C++"
+    // firstLang.replaceWith(newli)
+    
+    const firstLang = document.querySelector("li:nth-child(1)")
+    //secondLang.innerHTML = "Mojo" // directly change
+    const newli1 = document.createElement('li') // creating new element and replacing with old one  
+    newli1.textContent = "TS"
+    firstLang.replaceWith(newli1)
+
+    //Remove
+
+    const lastLang = document.querySelector('li:last-child')
+    lastLang.remove()
+
+
+</script>
+</html>
